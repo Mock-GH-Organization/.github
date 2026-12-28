@@ -1,0 +1,6 @@
+|| Repository || About || Type ||
+| Intro Module(s) | Short introductory module(s) suited to run on MATLAB Online & use MATLAB Drive. May contain public solution which students can check on honor system. | Public | 
+| Course Module(s) | Additional module(s) for enrollees of the course | Public or Private (*) | 
+| Teacher's Guide | Contains solutions intended only for TAs and other instructors adopting these course modules | Private |
+
+_(*) Even if public, content may not be broadly runnable, e.g., data sizes may exceed MATLAB Online or GitHub hard or practical limits, content may require student inputs/edits that are not publicly visible, or otherwise not designed for low-barrier broad reuse.

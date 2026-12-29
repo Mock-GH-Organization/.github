@@ -1,3 +1,20 @@
+# Mock GitHub Organization(s)
+
+
+## GitHub Org Use Cases
+
+### Transitional Project "Incubator"
+TODO 
+
+### Multilingual Project
+| Repository | About | 
+| --- | --- | 
+| Core Implementation | Project's core implementation, possibly with a reference language binding (e.g., a high-level language) maintained by core implementation developers | 
+| Language Binding | Binding to core implementation with a distinct language (may be maintained by team distinct from core implementation) | 
+| Shared Data | Maintenance of information/data different teams can build & test against independently | 
+
+
+### Course
 | Repository | About | Type |
 | --- | --- | --- |
 | Intro Module(s) | Short introductory module(s) suited to run on MATLAB Online & use MATLAB Drive. May contain public solution which students can check on honor system. | Public | 

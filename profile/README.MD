@@ -4,7 +4,7 @@
 ## GitHub Org Use Cases
 
 ### Transitional Project "Incubator"
-TODO 
+The [MCTs at INCF organization](https://github.com/MATLAB-Community-Toolboxes-at-INCF) illustrates this use case for projects of one language. This could be extended/adapted to cover multiple languages unified by a domain or theme. 
 
 ### Multilingual Project
 | Repository | About | 

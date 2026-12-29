@@ -13,6 +13,7 @@ The [MCTs at INCF organization](https://github.com/MATLAB-Community-Toolboxes-at
 | Language Binding | Binding to core implementation with a distinct language (may be maintained by team distinct from core implementation) | 
 | Shared Data | Maintenance of information/data different teams can build & test against independently | 
 
+One project that's adopted this pattern is [Cantera](https://github.com/Cantera).
 
 ### Course
 | Repository | About | Type |
